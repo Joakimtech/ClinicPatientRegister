@@ -10,6 +10,7 @@ Paper registers at Afya Bora Health Centre often lead to lost records and a lack
 * **Patient Registration (Create):** Registers new patients with strict client-side validation (`Patient ID` format `P0001`, full name length, gender selection, age range `0–120`, 10-digit Kenyan phone numbers starting with `07` or `01`, ward selection, and admission status) and prevents overwriting existing patient IDs.
 
 * **Real-Time Patient Register (Read):** Displays all registered patients in a `RecyclerView` powered by Firestore's `addSnapshotListener`, updating automatically across devices without manual refreshing.
+
 * **Quick Lookup:** Searches patients by `Patient ID` (or by tapping any item in the list) to populate the form fields for quick review or editing.
 * **Record Updates (Update):** Updates a patient's phone number, assigned ward (`Outpatient`, `Maternity`, `Paediatrics`, `Surgical`), and admission status (`SwitchCompat`).
 * **Safe Deletion (Delete):** Prompts staff with an `AlertDialog` confirmation before permanently deleting a patient record.
