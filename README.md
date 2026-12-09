@@ -15,6 +15,7 @@ Paper registers at Afya Bora Health Centre often lead to lost records and a lack
 * **Quick Lookup:** Searches patients by `Patient ID` (or by tapping any item in the list) to populate the form fields for quick review or editing.
 
 * **Record Updates (Update):** Updates a patient's phone number, assigned ward (`Outpatient`, `Maternity`, `Paediatrics`, `Surgical`), and admission status (`SwitchCompat`).
+
 * **Safe Deletion (Delete):** Prompts staff with an `AlertDialog` confirmation before permanently deleting a patient record.
 * **Ward & Admission Filtering:** Includes a ward filter `Spinner` (`whereEqualTo("ward", ...)`) and a **"Show admitted only"** `SwitchCompat` (`whereEqualTo("admitted", true)`) for quick ward-level views.
 * **Offline Support & Security Rules:** Leverages Firestore's built-in offline cache for uninterrupted data entry during network drops and enforces server-side Firestore Security Rules validating non-empty names and valid age bounds (`0–120`).
