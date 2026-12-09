@@ -25,6 +25,7 @@ Paper registers at Afya Bora Health Centre often lead to lost records and a lack
 ## Tech Stack
 
 * **Language:** Java
+
 * **UI Components:** AndroidX (`NestedScrollView`, `RecyclerView`, `CardView`, `SwitchCompat`, `Spinner`, `RadioGroup`, `AlertDialog`)
 * **Backend / Database:** Firebase Cloud Firestore
 * **Minimum SDK:** API 26 (Android 8.0)
