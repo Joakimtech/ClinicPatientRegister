@@ -7,6 +7,7 @@ An Android application built with Java and Firebase Cloud Firestore for **Afya B
 Paper registers at Afya Bora Health Centre often lead to lost records and a lack of real-time visibility between reception staff and hospital wards. This prototype provides a clean, single-screen Android application backed by **Cloud Firestore** so that patient registrations, ward assignments, and admission statuses stay synchronized across every connected device in real time.
 
 ## Features
+
 * **Patient Registration (Create):** Registers new patients with strict client-side validation (`Patient ID` format `P0001`, full name length, gender selection, age range `0–120`, 10-digit Kenyan phone numbers starting with `07` or `01`, ward selection, and admission status) and prevents overwriting existing patient IDs.
 
 * **Real-Time Patient Register (Read):** Displays all registered patients in a `RecyclerView` powered by Firestore's `addSnapshotListener`, updating automatically across devices without manual refreshing.
