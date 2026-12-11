@@ -59,6 +59,7 @@ Each document uses the validated `patientId` (e.g., `P0001`) as its Document ID:
    * Register an Android app with package name `com.example.clinicpatientregister`.
 
    * Download `google-services.json` and place it inside the `app/` directory.
+
    * Enable **Cloud Firestore** and configure the security rules for the `patients` collection.
 5. **Run the App:**
    Build and run the project on an Android emulator or physical device (API 26+).
