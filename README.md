@@ -57,6 +57,7 @@ Each document uses the validated `patientId` (e.g., `P0001`) as its Document ID:
    * Create a Firebase project in the [Firebase Console](https://console.firebase.google.com/).
      
    * Register an Android app with package name `com.example.clinicpatientregister`.
+
    * Download `google-services.json` and place it inside the `app/` directory.
    * Enable **Cloud Firestore** and configure the security rules for the `patients` collection.
 5. **Run the App:**
