@@ -44,7 +44,6 @@ Each document uses the validated `patientId` (e.g., `P0001`) as its Document ID:
 | `admitted` | `Boolean` | Current admission status | `true` if admitted, `false` otherwise |
 
 ## Setup & Installation
-
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/<your-username>/ClinicPatientRegister.git
