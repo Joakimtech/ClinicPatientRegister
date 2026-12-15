@@ -20,7 +20,6 @@ Paper registers at Afya Bora Health Centre often lead to lost records and a lack
 * **Offline Support & Security Rules:** Leverages Firestore's built-in offline cache for uninterrupted data entry during network drops and enforces server-side Firestore Security Rules validating non-empty names and valid age bounds (`0–120`).
 
 ## Tech Stack
-
 * **Language:** Java
 
 * **UI Components:** AndroidX (`NestedScrollView`, `RecyclerView`, `CardView`, `SwitchCompat`, `Spinner`, `RadioGroup`, `AlertDialog`)
