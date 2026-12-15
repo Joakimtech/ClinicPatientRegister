@@ -29,6 +29,7 @@ Paper registers at Afya Bora Health Centre often lead to lost records and a lack
 * **Minimum SDK:** API 26 (Android 8.0)
 
 ## Firestore Data Model (`patients` collection)
+
 Each document uses the validated `patientId` (e.g., `P0001`) as its Document ID:
 
 | Field | Type | Description | Validation Rule |
