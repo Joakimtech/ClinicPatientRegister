@@ -1,5 +1,4 @@
 # Afya Bora Clinic Patient Register
-
 An Android application built with Java and Firebase Cloud Firestore for **Afya Bora Health Centre** to replace manual paper-based patient registers with a centralized, real-time digital register accessible across reception and ward devices.
 
 ## Project Overview
