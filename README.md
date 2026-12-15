@@ -3,7 +3,6 @@
 An Android application built with Java and Firebase Cloud Firestore for **Afya Bora Health Centre** to replace manual paper-based patient registers with a centralized, real-time digital register accessible across reception and ward devices.
 
 ## Project Overview
-
 Paper registers at Afya Bora Health Centre often lead to lost records and a lack of real-time visibility between reception staff and hospital wards. This prototype provides a clean, single-screen Android application backed by **Cloud Firestore** so that patient registrations, ward assignments, and admission statuses stay synchronized across every connected device in real time.
 
 ## Features
